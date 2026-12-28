@@ -8,7 +8,7 @@
 
 <p align="center">English and French · v0.1.3</p>
 
-<p align="center"><a href="https://github.com/Blaeste/WhoBrokeIt/releases/latest">Latest release</a></p>
+<p align="center"><a href="https://www.curseforge.com/wow/addons/who-broke-it-addon-conflict-error-crash-finder">Download on CurseForge</a> · <a href="https://github.com/Blaeste/WhoBrokeIt/releases/latest">Latest release</a></p>
 
 ---
 
