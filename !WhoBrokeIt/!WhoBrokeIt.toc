@@ -1,0 +1,31 @@
+## Interface: 16001
+## Title: |cffFF6FA3Who Broke It?|r |cffCAA76Aby Blaeste|r
+## Notes: Finds which addon broke your interface: errors explained, conflicts found by halves, suspects after a session that ended badly. /wbi
+## Notes-frFR: Trouve quel addon a cassé ton interface : erreurs expliquées, conflits trouvés par moitiés, suspects après une session mal terminée. /wbi
+## Author: Blaeste
+## Version: 0.1.3
+## IconTexture: Interface\AddOns\!WhoBrokeIt\Media\Logo
+## SavedVariables: WhoBrokeItDB
+## AddonCompartmentFunc: WhoBrokeIt_OnCompartmentClick
+## Category: Development Tools
+## X-License: GPL v2
+
+Locale.lua
+Core.lua
+Sort.lua
+Capture.lua
+Addons.lua
+Verdict.lua
+Report.lua
+Crash.lua
+Finder.lua
+Locales\frFR_Errors.lua
+Locales\frFR_Finder.lua
+Locales\frFR_UI.lua
+UI\Kit.lua
+UI\List.lua
+UI\Pages.lua
+UI\Options.lua
+UI\Window.lua
+UI\Alerts.lua
+Commands.lua

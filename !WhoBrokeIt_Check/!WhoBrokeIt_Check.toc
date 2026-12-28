@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: |cffFF6FA3Who Broke It?|r (control)
+## Notes: Empty, always off. If it is on, somebody used "Enable all": then the session mark proves nothing. Leave it alone.
+## Notes-frFR: Vide, toujours désactivé. S'il est actif, quelqu'un a cliqué sur « Tout activer » : la marque de session ne prouve alors plus rien. N'y touche pas.
+## Author: Blaeste
+## Version: 0.1.3
+## Group: !WhoBrokeIt
+## LoadOnDemand: 1
+## DefaultState: disabled
+
+Empty.lua

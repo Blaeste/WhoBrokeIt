@@ -1,0 +1,1 @@
+-- Empty on purpose: only the enabled or disabled state of this addon is used. See Crash.lua in !WhoBrokeIt.
